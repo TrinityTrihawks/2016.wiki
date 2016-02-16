@@ -1,0 +1,44 @@
+# Communication Format
+
+**We use I2C**
+
+## Outputs
+
+Output for X, Low: 28
+Output for X, High: 29
+
+Output for Y, Low: 2A
+Output for Y, High: 2B
+
+Output for Z, Low: 2C
+Output for Z, High: 2D
+
+
+
+## Control Registers
+
+Control Register 1: 20, Default: 07, Changed to: 0F           
+       _Enables axis and powered mode_
+
+
+Control Register 2: 21, Default: 00, Changed to: -       
+       _High-pass filter settings_
+
+Control Register 3: 22, Default: 00, Changed to: 88                    
+       _Interrupts_
+
+Control Register 4: 23, Default: 00, Changed to: -                       
+       _Block data updates, endian data selection, _
+
+Control Register 5: 24, Default: 00, Changed to: -                               
+       _More stuff we probably won't use_
+
+
+
+
+
+
+
+
+
+
