@@ -18,7 +18,7 @@ Output for Z, High: 2D
 ## Control Registers
 
 Control Register 1: 20, Default: 07, Changed to: 0F           
-       _Enables axis and powered mode_
+       _Enables axis and powered mode. Also Output data rate and Bandwidth selection._
 
 
 Control Register 2: 21, Default: 00, Changed to: -       
