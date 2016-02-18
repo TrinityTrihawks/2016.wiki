@@ -37,7 +37,8 @@ Control Register 5: 24, Default: 00, Changed to: -
 
 
 
-If you want to know more, go look at this page: https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf
+If you want to know more, go look at this page: https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf     
+           Alternatively: https://github.com/TrinityTrihawks/2016/blob/master/LSM9DS0.pdf
 
 
 
