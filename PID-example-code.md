@@ -1,4 +1,9 @@
-         /*    public double errorCompute() {
+     /*
+     *  Example PID controller
+     *
+     * @author Jack Rausch
+     */
+/*    public double errorCompute() {
     	// How long since we last calculated
     	double now = time.get();
     	double timeChange = now - lastTime;
@@ -24,3 +29,5 @@
         ki = Ki;
         kd = Kd;
     }
+    // DO NOT DELETE THIS CODE EVER!!!!!
+    */
