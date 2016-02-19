@@ -17,7 +17,16 @@ FIFO can be found on page 23 of the pdf*
 
 SPI interfaces can be found on page 17 of the pdf*
 
-##Accelerometer
+##Accelerometer  
+  
+  
+  
+  
+  
+*This can be found at: https://github.com/TrinityTrihawks/2016/blob/master/LSM9DS0.pdf
+
+
+
 
 
 
