@@ -13,6 +13,8 @@ Output for Z axis, High: 2D
 
 ## Control Registers
 
+**Page 55 and onward**
+
 Control Register 0: 1F, Default: 00, Changed to: --    
 _FIFO and High pass filtering enabling_                               
 
