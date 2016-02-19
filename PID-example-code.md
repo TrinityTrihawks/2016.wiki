@@ -3,7 +3,7 @@
      *
      * @author Jack Rausch
      */
-/*    public double errorCompute() {
+     /*    public double errorCompute() {
     	// How long since we last calculated
     	double now = time.get();
     	double timeChange = now - lastTime;
