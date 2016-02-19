@@ -28,10 +28,10 @@ Control Register 3: 22, Default: 00, Changed to: 88
        _Interrupts_
 
 Control Register 4: 23, Default: 00, Changed to: -                       
-       _Block data updates, endian data selection, _
+       _Block data updates, endian data selection, self-test and SPI serial interface mode selection_
 
 Control Register 5: 24, Default: 00, Changed to: -                               
-       _More stuff we probably won't use_
+       _Memory content reboot, FIFO and high-pass filter enabling_
 
 
 
@@ -39,6 +39,8 @@ Control Register 5: 24, Default: 00, Changed to: -
 
 If you want to know more, go look at this page: https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf     
            Alternatively: https://github.com/TrinityTrihawks/2016/blob/master/LSM9DS0.pdf
+
+
 
 
 
