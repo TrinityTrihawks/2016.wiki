@@ -43,5 +43,5 @@ _More Magnetometer stuff_
 ^Was changed back to 00, possibly fixed problem. Do not use 04.                                                          
 ^**IMPORTANT** Disables continuous mode                                
 
-
+For further reference see the Terms page
 If you want to know more, look at this link: https://cdn.sparkfun.com/assets/f/6/1/f/0/LSM9DS0.pdf
